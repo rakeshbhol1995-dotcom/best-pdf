@@ -1,0 +1,54 @@
+DEVELOPER CV - Color Analysis
+============================================================
+
+HEADER BACKGROUND COLORS (dark blue area):
+------------------------------------------------------------
+Pos ( 200, 40): RGB( 15, 22, 40) = #0f1628
+Pos ( 400, 40): RGB( 15, 22, 40) = #0f1628
+Pos ( 600, 40): RGB( 15, 22, 40) = #0f1628
+Pos ( 800, 40): RGB( 15, 22, 40) = #0f1628
+Pos ( 200, 80): RGB( 15, 22, 40) = #0f1628
+Pos ( 400, 80): RGB( 15, 22, 40) = #0f1628
+Pos ( 600, 80): RGB( 15, 22, 40) = #0f1628
+Pos ( 800, 80): RGB( 15, 22, 40) = #0f1628
+Pos ( 200,120): RGB( 15, 22, 40) = #0f1628
+Pos ( 400,120): RGB( 15, 22, 40) = #0f1628
+Pos ( 600,120): RGB( 15, 22, 40) = #0f1628
+Pos ( 800,120): RGB( 15, 22, 40) = #0f1628
+Pos ( 200,160): RGB( 15, 22, 40) = #0f1628
+Pos ( 400,160): RGB( 15, 22, 40) = #0f1628
+Pos ( 600,160): RGB( 15, 22, 40) = #0f1628
+Pos ( 800,160): RGB( 15, 22, 40) = #0f1628
+Pos ( 200,200): RGB( 15, 22, 40) = #0f1628
+Pos ( 400,200): RGB( 15, 22, 40) = #0f1628
+Pos ( 600,200): RGB(255,255,255) = #ffffff
+Pos ( 800,200): RGB( 15, 22, 40) = #0f1628
+
+TEXT COLORS (especially the cyan 'Web3 & Blockchain'):
+------------------------------------------------------------
+'Senior Full Stack Developer' -> RGB(255,255,255) = #ffffff
+'Web3 & Blockchain Specialist' -> RGB(6,182,212) = #06b6d4
+'portfolio.dev' -> RGB(200,200,200) = #c8c8c8
+'contact@dev.com' -> RGB(200,200,200) = #c8c8c8
+'+1 234 567 890' -> RGB(200,200,200) = #c8c8c8
+'Profile Summary' -> RGB(15,23,42) = #0f172a
+'Senior Full Stack Developer specializing in Web3, ' -> RGB(80,80,80) = #505050
+'Passionate about building decentralized applicatio' -> RGB(80,80,80) = #505050
+'Node.js, and Solidity.' -> RGB(80,80,80) = #505050
+'Technical Skills' -> RGB(15,23,42) = #0f172a
+'• React / Next.js (95%)' -> RGB(15,23,42) = #0f172a
+'• Node.js / Express (90%)' -> RGB(15,23,42) = #0f172a
+'• Solidity / Web3 (85%)' -> RGB(15,23,42) = #0f172a
+'• TypeScript (92%)' -> RGB(15,23,42) = #0f172a
+'• MongoDB / PostgreSQL (88%)' -> RGB(15,23,42) = #0f172a
+'• AWS / Cloud (82%)' -> RGB(15,23,42) = #0f172a
+'Areas of Expertise' -> RGB(15,23,42) = #0f172a
+'Frontend Dev' -> RGB(15,23,42) = #0f172a
+'React, Vue, Angular' -> RGB(100,100,100) = #646464
+'Backend Dev' -> RGB(15,23,42) = #0f172a
+'Node, Python, Go' -> RGB(100,100,100) = #646464
+'Web3 / Blockchain' -> RGB(15,23,42) = #0f172a
+'Solidity, Ethereum' -> RGB(100,100,100) = #646464
+'UI/UX Design' -> RGB(15,23,42) = #0f172a
+'Figma, Adobe XD' -> RGB(100,100,100) = #646464
+'Generated via Portfolio Website' -> RGB(150,150,150) = #969696

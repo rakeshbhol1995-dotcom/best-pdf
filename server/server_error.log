@@ -1,0 +1,11 @@
+2026-01-05T14:38:48.236Z - os is not defined
+ReferenceError: os is not defined
+    at C:\Users\BUNTY\Desktop\pdf editer\server\server.js:243:25
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+2026-01-05T16:12:44.909Z - Operation `hybriddocuments.findOne()` buffering timed out after 10000ms
+MongooseError: Operation `hybriddocuments.findOne()` buffering timed out after 10000ms
+    at Timeout.<anonymous> (C:\Users\BUNTY\Desktop\pdf editer\server\node_modules\mongoose\lib\drivers\node-mongodb-native\collection.js:187:23)
+    at listOnTimeout (node:internal/timers:588:17)
+    at process.processTimers (node:internal/timers:523:7)
+

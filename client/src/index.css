@@ -1,0 +1,108 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Quill Editor Base Styles */
+.ql-container {
+    min-height: 400px;
+    font-size: 16px;
+    background: white;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.ql-editor {
+    min-height: 400px;
+    padding: 40px !important;
+    line-height: 1.6;
+}
+
+/* Preserve PDF HTML Formatting */
+.ql-editor p {
+    margin-bottom: 0.5em;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+.ql-editor span {
+    font-family: inherit;
+    font-size: inherit;
+}
+
+/* PyMuPDF HTML Output Styles */
+.ql-editor div[style] {
+    all: revert;
+}
+
+.ql-editor span[style] {
+    all: revert;
+}
+
+/* Preserve inline styles from PDF */
+.ql-editor * {
+    font-family: inherit !important;
+}
+
+/* Better spacing for PDF content */
+.ql-editor h1,
+.ql-editor h2,
+.ql-editor h3 {
+    margin-top: 1em;
+    margin-bottom: 0.5em;
+    font-weight: bold;
+}
+
+.ql-editor h1 {
+    font-size: 2em;
+}
+
+.ql-editor h2 {
+    font-size: 1.5em;
+}
+
+.ql-editor h3 {
+    font-size: 1.17em;
+}
+
+/* Print Styles for PDF Generation */
+@media print {
+    @page {
+        margin: 2cm;
+        size: A4;
+    }
+
+    body {
+        visibility: hidden;
+        background: white;
+    }
+
+    #printable-content {
+        visibility: visible;
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        overflow: visible;
+    }
+
+    /* Hide all UI elements */
+    nav,
+    header,
+    footer,
+    button,
+    .toolbar,
+    .ql-toolbar {
+        display: none !important;
+    }
+
+    /* Ensure editor content is visible and formatted */
+    .ql-container.ql-snow {
+        border: none !important;
+    }
+
+    .ql-editor {
+        padding: 0 !important;
+        overflow: visible !important;
+    }
+}

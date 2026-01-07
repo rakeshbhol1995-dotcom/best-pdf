@@ -1,0 +1,33 @@
+PDF Color Analysis Report
+==================================================
+
+File: 1767621099672-99_Statement.pdf
+Page size: 595.280029296875 x 841.8900146484375
+
+HEADER AREA COLORS (top 200px):
+--------------------------------------------------
+Position (100, 50): RGB(255,255,255) = #ffffff
+Position (300, 50): RGB(255,255,255) = #ffffff
+Position (500, 50): RGB(255,255,255) = #ffffff
+Position (100,100): RGB( 63, 63, 63) = #3f3f3f
+Position (300,100): RGB(255,255,255) = #ffffff
+Position (500,100): RGB(255,255,255) = #ffffff
+Position (100,150): RGB(255,255,255) = #ffffff
+Position (300,150): RGB(255,255,255) = #ffffff
+Position (500,150): RGB(255,255,255) = #ffffff
+Position (100,200): RGB(244,247,249) = #f4f7f9
+Position (300,200): RGB(244,247,249) = #f4f7f9
+Position (500,200): RGB(244,247,249) = #f4f7f9
+
+TEXT COLORS:
+--------------------------------------------------
+'Statement of Account' -> RGB(40,40,40) = #282828
+'Generated on: 26/12/2025' -> RGB(100,100,100) = #646464
+'GSTBill App' -> RGB(100,100,100) = #646464
+'To: 99' -> RGB(0,0,0) = #000000
+'Phone: No Phone' -> RGB(0,0,0) = #000000
+'Total Billed:' -> RGB(0,0,0) = #000000
+'Total Paid:' -> RGB(0,0,0) = #000000
+'Balance Due:' -> RGB(0,0,0) = #000000
+'INR 13110.98' -> RGB(0,0,0) = #000000
+'INR 5000.00' -> RGB(0,0,0) = #000000

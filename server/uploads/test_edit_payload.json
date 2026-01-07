@@ -1,0 +1,47 @@
+[
+    {
+        "pageNumber": 1,
+        "imagePath": "uploads/images/1767625286690/page_1.png",
+        "width": 2481.15,
+        "height": 3506.97,
+        "textBlocks": [
+            {
+                "text": "Statement of Account",
+                "x": 165.4866147994995,
+                "y": 137.789020614624,
+                "width": 877.1260087966918,
+                "height": 126.05076267242431,
+                "fontSize": 91.74,
+                "fontFamily": "Helvetica",
+                "color": "#282828",
+                "flags": 0,
+                "_id": "695bd2494fde59552bd2742f"
+            },
+            {
+                "text": "Generated on: 29/12/2025",
+                "x": 165.4866147994995,
+                "y": 262.50485961914063,
+                "width": 486.8473886489868,
+                "height": 57.29579109191894,
+                "fontSize": 41.7,
+                "fontFamily": "Helvetica",
+                "color": "#646464",
+                "flags": 0,
+                "_id": "695bd2494fde59552bd27430"
+            },
+            {
+                "text": "To: BACKEND TEST SUCCESS",
+                "x": 236.40944744110107,
+                "y": 442.917043762207,
+                "width": 489.3911548233032,
+                "height": 68.90505683898925,
+                "fontSize": 50.04,
+                "fontFamily": "Helvetica-Bold",
+                "color": "#000000",
+                "flags": 16,
+                "_id": "695bd2494fde59552bd27432"
+            }
+        ],
+        "_id": "695bd2494fde59552bd2742e"
+    }
+]
